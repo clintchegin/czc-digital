@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CZC Digital LLC is a Texas limited liability company and independent software studio building mobile learning apps, including Laoshi for iOS.">
+  <title>CZC Digital LLC</title>
+  <style>
+    :root {
+      --paper: #f4efe6;
+      --ink: #1c1814;
+      --muted: #5d574e;
+      --line: #d8d0c3;
+      --accent: #8f2d14;
+      --card: #fffaf3;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    body {
+      font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem 3rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 2.25rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .mark {
+      display: inline-block;
+      width: 0.7rem;
+      height: 0.7rem;
+      background: var(--accent);
+      margin-bottom: 1.25rem;
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: clamp(2.25rem, 6vw, 3.15rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+    }
+
+    .legal {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .lead {
+      font-size: 1.2rem;
+      line-height: 1.55;
+      margin: 0 0 2.75rem;
+      max-width: 34rem;
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 0.82rem;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 1rem;
+    }
+
+    .product {
+      background: var(--card);
+      border: 1px solid var(--line);
+      padding: 1.6rem 1.5rem 1.5rem;
+      margin-bottom: 2.75rem;
+    }
+
+    .product-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.55rem;
+    }
+
+    .product h3 {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 1.7rem;
+      font-weight: 400;
+      margin: 0;
+    }
+
+    .hanzi {
+      font-family: "Songti SC", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+      color: var(--accent);
+      font-weight: 400;
+      margin-left: 0.35rem;
+      font-size: 1.45rem;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 0.22rem 0.5rem;
+      white-space: nowrap;
+    }
+
+    .product p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .contact p {
+      margin: 0;
+    }
+
+    a {
+      color: var(--ink);
+      text-underline-offset: 0.18em;
+    }
+
+    a:hover {
+      color: var(--accent);
+    }
+
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer p { margin: 0; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <span class="mark" aria-hidden="true"></span>
+      <h1>CZC Digital LLC</h1>
+      <p class="legal">A Texas limited liability company</p>
+    </header>
+
+    <p class="lead">An independent software studio building mobile learning apps.</p>
+
+    <section aria-labelledby="product-label">
+      <h2 id="product-label">Product</h2>
+      <article class="product">
+        <div class="product-head">
+          <h3>Laoshi <span class="hanzi" lang="zh-Hans" title="Laoshi">老师</span></h3>
+          <span class="badge">Coming soon</span>
+        </div>
+        <p>A Mandarin Chinese learning app for iOS.</p>
+      </article>
+    </section>
+
+    <section class="contact" aria-labelledby="contact-label">
+      <h2 id="contact-label">Contact</h2>
+      <p><a href="mailto:cchegin@gmail.com">cchegin@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 CZC Digital LLC</p>
+    </footer>
+  </main>
+</body>
+</html>
