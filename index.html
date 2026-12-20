@@ -3,185 +3,131 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="CZC Digital LLC is a Texas limited liability company and independent software studio building mobile learning apps, including Laoshi for iOS.">
-  <title>CZC Digital LLC</title>
-  <style>
-    :root {
-      --paper: #f4efe6;
-      --ink: #1c1814;
-      --muted: #5d574e;
-      --line: #d8d0c3;
-      --accent: #8f2d14;
-      --card: #fffaf3;
-    }
-
-    * { box-sizing: border-box; }
-
-    html, body {
-      margin: 0;
-      padding: 0;
-      background: var(--paper);
-      color: var(--ink);
-    }
-
-    body {
-      font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 1.0625rem;
-      line-height: 1.65;
-      min-height: 100vh;
-    }
-
-    .page {
-      max-width: 40rem;
-      margin: 0 auto;
-      padding: 4.5rem 1.5rem 3rem;
-    }
-
-    header {
-      border-bottom: 1px solid var(--line);
-      padding-bottom: 2.25rem;
-      margin-bottom: 2.5rem;
-    }
-
-    .mark {
-      display: inline-block;
-      width: 0.7rem;
-      height: 0.7rem;
-      background: var(--accent);
-      margin-bottom: 1.25rem;
-    }
-
-    h1 {
-      font-family: Georgia, "Times New Roman", Times, serif;
-      font-size: clamp(2.25rem, 6vw, 3.15rem);
-      font-weight: 400;
-      letter-spacing: -0.02em;
-      line-height: 1.15;
-      margin: 0 0 0.6rem;
-    }
-
-    .legal {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .lead {
-      font-size: 1.2rem;
-      line-height: 1.55;
-      margin: 0 0 2.75rem;
-      max-width: 34rem;
-    }
-
-    h2 {
-      font-family: Georgia, "Times New Roman", Times, serif;
-      font-size: 0.82rem;
-      font-weight: 400;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin: 0 0 1rem;
-    }
-
-    .product {
-      background: var(--card);
-      border: 1px solid var(--line);
-      padding: 1.6rem 1.5rem 1.5rem;
-      margin-bottom: 2.75rem;
-    }
-
-    .product-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 1rem;
-      flex-wrap: wrap;
-      margin-bottom: 0.55rem;
-    }
-
-    .product h3 {
-      font-family: Georgia, "Times New Roman", Times, serif;
-      font-size: 1.7rem;
-      font-weight: 400;
-      margin: 0;
-    }
-
-    .hanzi {
-      font-family: "Songti SC", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
-      color: var(--accent);
-      font-weight: 400;
-      margin-left: 0.35rem;
-      font-size: 1.45rem;
-    }
-
-    .badge {
-      font-size: 0.72rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      border: 1px solid var(--accent);
-      padding: 0.22rem 0.5rem;
-      white-space: nowrap;
-    }
-
-    .product p {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    .contact p {
-      margin: 0;
-    }
-
-    a {
-      color: var(--ink);
-      text-underline-offset: 0.18em;
-    }
-
-    a:hover {
-      color: var(--accent);
-    }
-
-    footer {
-      margin-top: 3.5rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    footer p { margin: 0; }
-  </style>
+  <meta name="description" content="CZC Digital LLC is an independent software studio in Austin, Texas, building mobile learning software, including Laoshi for iOS.">
+  <title>CZC Digital LLC · Independent software studio in Austin, Texas</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <main class="page">
-    <header>
-      <span class="mark" aria-hidden="true"></span>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="mark" aria-hidden="true"></span>
+        <span>CZC Digital LLC</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="laoshi.html">Laoshi</a>
+        <a href="about.html">About</a>
+        <a href="support.html">Support</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <section class="hero">
+      <p class="kicker">Austin, Texas</p>
       <h1>CZC Digital LLC</h1>
-      <p class="legal">A Texas limited liability company</p>
-    </header>
+      <p class="legal">A Texas limited liability company and independent software studio</p>
+      <p class="lead">We design and build mobile learning software with a quiet, durable interface and a serious respect for the learner’s time.</p>
+      <p>CZC Digital LLC is based in Austin, Texas. The studio’s current work is focused on language study for iPhone: software that helps people practice steadily, review what they have learned, and keep going without noise or gimmicks.</p>
+      <div class="hero-actions">
+        <a class="button" href="laoshi.html">Explore Laoshi</a>
+        <a class="button-secondary" href="about.html">About the studio</a>
+      </div>
+    </section>
 
-    <p class="lead">An independent software studio building mobile learning apps.</p>
-
-    <section aria-labelledby="product-label">
-      <h2 id="product-label">Product</h2>
+    <section class="section" aria-labelledby="product-label">
+      <p class="section-label" id="product-label">Featured product</p>
       <article class="product">
         <div class="product-head">
-          <h3>Laoshi <span class="hanzi" lang="zh-Hans" title="Laoshi">老师</span></h3>
-          <span class="badge">Coming soon</span>
+          <h2>Laoshi <span class="hanzi" lang="zh-Hans" title="Laoshi">老师</span></h2>
+          <span class="badge">Private beta</span>
         </div>
-        <p>A Mandarin Chinese learning app for iOS.</p>
+        <p>Laoshi is CZC Digital LLC’s Mandarin Chinese learning app for iOS. It is in active development and private beta. The app is being built around HSK-aligned vocabulary and spaced repetition, character reading and writing practice, listening and tones, and offline-friendly study on iPhone.</p>
+        <p style="margin-top: 1rem;"><a href="laoshi.html">Read the Laoshi overview</a></p>
       </article>
     </section>
 
-    <section class="contact" aria-labelledby="contact-label">
-      <h2 id="contact-label">Contact</h2>
-      <p><a href="mailto:support@czcdigital.com">support@czcdigital.com</a></p>
+    <section class="section" aria-labelledby="focus-label">
+      <p class="section-label" id="focus-label">Studio focus</p>
+      <h2>Mobile learning software, built with care</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Practice that compounds</h3>
+          <p>Learning software should make the next useful review obvious. We care about memory, retrieval, and a study rhythm a person can keep on an ordinary weekday.</p>
+        </article>
+        <article class="card">
+          <h3>Native iOS craft</h3>
+          <p>Laoshi is being designed as an iPhone app first: readable type, calm navigation, and study tools that remain usable when a network connection is weak or unavailable.</p>
+        </article>
+      </div>
     </section>
 
-    <footer>
-      <p>&copy; 2026 CZC Digital LLC</p>
-    </footer>
+    <section class="section" aria-labelledby="principles-label">
+      <p class="section-label" id="principles-label">Design principles</p>
+      <h2>How the studio works</h2>
+      <div class="principles">
+        <article class="principle">
+          <h3>Clarity over spectacle</h3>
+          <p>Interfaces should explain themselves. We prefer plain language, stable layouts, and controls that do one job well.</p>
+        </article>
+        <article class="principle">
+          <h3>Respect for attention</h3>
+          <p>Study time is scarce. The product should not compete with the material through streaks theater, clutter, or unnecessary interruption.</p>
+        </article>
+        <article class="principle">
+          <h3>Honest product status</h3>
+          <p>Laoshi is not yet a public App Store release. This site describes the work as it stands: active development and private beta.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="explore-label">
+      <p class="section-label" id="explore-label">On this site</p>
+      <h2>Company pages</h2>
+      <div class="link-grid">
+        <article class="card">
+          <h3><a href="about.html">About</a></h3>
+          <p>Company overview, studio mission, and the engineering and learning philosophy behind CZC Digital LLC.</p>
+        </article>
+        <article class="card">
+          <h3><a href="laoshi.html">Laoshi</a></h3>
+          <p>A substantive look at the Mandarin Chinese learning app for iOS, including study areas and current status.</p>
+        </article>
+        <article class="card">
+          <h3><a href="support.html">Support</a></h3>
+          <p>How to reach the studio, what to expect in a reply, and practical answers for app and website questions.</p>
+        </article>
+        <article class="card">
+          <h3><a href="contact.html">Contact</a></h3>
+          <p>Business and support contacts for CZC Digital LLC in Austin, Texas.</p>
+        </article>
+        <article class="card">
+          <h3><a href="privacy.html">Privacy Policy</a></h3>
+          <p>How CZC Digital LLC handles information on this website and in its software.</p>
+        </article>
+        <article class="card">
+          <h3><a href="terms.html">Terms of Use</a></h3>
+          <p>Terms covering use of the CZC Digital LLC website and software.</p>
+        </article>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 CZC Digital LLC · Austin, Texas</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="about.html">About</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
